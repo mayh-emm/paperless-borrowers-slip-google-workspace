@@ -249,7 +249,7 @@ Before adding an open-source license, confirm that publication and licensing are
 ## Author
 
 **Emman Ray S. Rodriguez**  
-Developer of the Paperless Borrower's Slip workflow for the Computer Engineering Laboratory Office
+Developer of the Paperless Borrower's Slip workflow for the PUP Computer Engineering Laboratory Office
 
 ## Acknowledgment
 
